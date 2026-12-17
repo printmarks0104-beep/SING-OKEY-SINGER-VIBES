@@ -8,7 +8,18 @@ Designed for home karaoke, family gatherings, parties, rehearsals and karaoke ho
 
 ## Release downloads
 
-This repository is the public release and product-information hub for SING’OKEY. Check the [Releases page](https://github.com/printmarks0104-beep/SING-OKEY-SINGER-VIBES/releases) for published customer APKs when available. No customer APK is being announced by this README.
+This repository is the public release and product-information hub for SING’OKEY. Check the [Releases page](https://github.com/printmarks0104-beep/SING-OKEY-SINGER-VIBES/releases) for published customer APKs when available. The currently published stable APK is **v1.0.9**. A consolidated next Customer release is being prepared; the existing APK remains available until the replacement is published. See the [upcoming release notes](NEXT-RELEASE.md) for the full list of changes. Visit the [official website](https://singokey.pages.dev) for the feature showcase.
+
+## Coming in the next release
+
+- **Flagship Stage:** Android TV and mobile landscape, with docked keypad, Songbook, queue, Soundcard, reactions and Premium tools; improved focus, fonts, lyric readability and TV layout.
+- **YouTube AI Karaoke Creation:** eligible on-screen karaoke lyrics become a local karaoke song with configured lyric styles, word highlighting, countdowns and improved source-video timing; internet and verified access required.
+- **Party Hub and Custom Soundcard:** import up to 24 custom effects, preview, rename, remove, favorite and manage volume and slots; 12 live reactions, singer profiles, guest voting and paired-device features.
+- **Smart Remote and mirroring:** paired browsing, remote reservations, live sound effects and TV-to-phone stage mirroring over trusted Wi-Fi.
+- **Digital video recording:** save and share karaoke video with a subtle SING’OKEY watermark, eligible playback audio plus microphone, and improved recording recovery.
+- **Local media and polish:** enhanced LRC timing, local LRC import, optional online lyric lookup, shuffle/repeat, A–B practice loops, silent video backgrounds, improved layouts and tool presets.
+
+These are updates in Android source for the next release, not a claim that the current APK includes them. [Full release notes and release checklist](NEXT-RELEASE.md).
 
 ## Karaoke features
 
@@ -82,10 +93,10 @@ The following optional features are represented in the reviewed source. Some rem
 | Button textures | Carbon, Metal, Gold, Neon |
 | Stage & appearance | Dock navigation, personal stage videos, photo slideshows, saved stage presets, additional lyric styles and animations, word-by-word lyric palettes, extra idle showcase layouts, event branding |
 | Animated overlays | Additional Interlude, Instrumental Intro and Song Readout presets; custom Interlude and Readout GIF/PNG |
-| Audio & performance | Digital Soundcard, advanced vocal effects, saved vocal presets, SF2 library management, per-song SoundFont profiles, score history and personal bests, practice loops, recording and WAV export, automatic volume matching |
-| TV & events | Advanced external-display controls, separate singer/audience views, host controls, guest QR song requests, singer rotation, fair queue and event presets |
+| Audio & performance | Digital Soundcard, advanced vocal effects, saved vocal presets, SF2 library management, per-song SoundFont profiles, score history and personal bests, practice loops, microphone and mixed audio recording with WAV export, screen recording and video sharing, custom Soundcard effects, automatic volume matching |
+| TV & events | Flagship Stage, advanced external-display controls, separate singer/audience views, host controls, guest QR song requests, singer rotation, fair queue, event presets, reactions and Party Hub |
 | Song library | Smart song lists, saved karaoke sets, personal tags and notes, duplicate finder and playlist cleanup |
-| Online media | Karaoke video download tools |
+| Online media | Karaoke video download tools, music-only and silent background saves, AI Karaoke Creation pilot |
 | Account convenience | Google sign-in and purchase restoration; cross-device settings sync is a preview pending backend deployment and validation |
 
 ### Animated banner collection
@@ -112,9 +123,9 @@ The Off option remains available in each category. Premium custom GIF/PNG import
 - Initial asset download and online services require an internet connection. Installed local song packs and supported local media can be played offline.
 - The three configured setup assets total approximately 773 MB (737 MiB), before APK installation and additional media/storage requirements.
 - Microphone, speech recognition, external displays, recording, picture-in-picture and audio effects depend on device compatibility and permissions.
-- Mixed microphone/app-audio recording requires Android 10 or newer and explicit system consent; available capture routes depend on device support. Recording export is WAV audio, not video.
+- Mixed microphone/app-audio recording requires Android 10 or newer and explicit system consent; available capture routes depend on device support. Separate audio recording supports WAV export; the upcoming release also supports screen video recording and sharing with eligible karaoke playback and microphone audio on compatible devices.
 - Lifetime Premium purchases and restoration depend on verified account entitlement and service availability. The settings-sync backend remains a preview pending deployment.
-- This feature overview describes the December 9, 2026 development snapshot. A feature appearing here is not proof that it has passed final device or release testing. Public download availability, final Premium offering and compatibility will be confirmed in release notes.
+- This feature overview includes updates through December 17, 2026; the pending changes are identified above and in NEXT-RELEASE.md. A feature appearing here is not proof that it has passed final device or release testing. Public download availability, final Premium offering and compatibility will be confirmed in release notes.
 
 ## Technology & acknowledgments
 
